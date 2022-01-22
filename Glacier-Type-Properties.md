@@ -1,0 +1,79 @@
+RTP::cBase
+-----------
+
+Description:
+> This class is a startup class for every Glacier class type. It contains only type name "RTP::cBase"
+
+ZGEOM
+-----
+
+Description:
+> This class is a base for most in-game objects.
+
+Parent type: RTP::cBase
+
+Properties:
+
+| Name | Type | Offset |
+|------|------|--------|
+| BoundingBox | EBoundingBox ( BOUNDING_DynamicAutoAssign = 2, BOUNDING_Dynamic = 1, BOUNDING_Static = 0 ) | N/A |
+| Matrix | float[9] | N/A |
+| Position | float[3] | N/A |
+| Inactive | bool | N/A |
+| PrimId | int | N/A |
+
+ZGROUP
+-------
+
+Description:
+> Some sort of 'grouped' objects on scene.
+
+Parent type: ZGEOM
+
+Properties:
+
+| Name | Type | Offset |
+|------|------|--------|
+| property_40 | float | 0x40 |
+| bLightShinesIn | bool | N/A |
+| bLightShinesOut | bool | N/A |
+
+ZTreeGroup
+-----------
+
+Description:
+> Same to ZGROUP but more abilities to make group static/dynamic/private and etc.
+
+Parent type: ZGROUP
+
+Properties:
+
+| Name | Type | Offset |
+|------|------|--------|
+| bIsDynamicContainer | bool | N/A |
+| bIsPrivate | bool | N/A |
+| bIsStaticContainer | bool | N/A |
+
+ZROOM
+------
+
+Description:
+> Root entity on the scene that contains all objects.
+
+Parent type: ZTreeGroup
+
+Properties:
+
+| Name | Type | Offset | Comment |
+|------|------|--------|---------|
+| property_6C | uint | 0x6C | ? |
+| property_84 | int8 | 0x84 | ? |
+| NoiseLevel | ENoiseLevel: eNoEvents = 5, eVeryNoisy = 4, eNoisy = 3, eNormal = 2, eQuiet = 1, eSuperQuiet = 0) | N/A | Describes noise level on scene |
+| Location | ELocation: eBOTH = 3, eINSIDE = 2, eOUTSIDE = 1, eOUTSIDE = 0 | Describes type of location | 
+| property_12C | container | 0x12C | ? |
+| NotInRoomData | bool | N/A | ? Maybe something about room tree coli data |
+| DisableAudiEvt | bool | N/A | ? Disable Audio Environment? |
+| ExitOffsets| uint | 0x74 | Contains offset in BUF file for 'exits' | 
+| NeighborsOffset | uint | 0x84 | Contains offset in BUF file for 'neighbors' |
+| EnvironmentLight | ZGEOMREF (string) | ? | Contains entity ID of type ZENVIRONMENT | 
+| property_134 | float[3] | ? | ? |
