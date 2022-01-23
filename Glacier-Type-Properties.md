@@ -22,6 +22,20 @@ Properties:
 | Inactive | bool | N/A |
 | PrimId | int | N/A |
 
+ZSTDOBJ
+-------
+
+Description:
+> Base class for in-game objects
+
+Parent type: ZGEOM
+
+Properties:
+
+| Name | Type | Offset |
+|------|------|--------|
+| Invisible | bool | N/A |
+
 ZGROUP
 -------
 
