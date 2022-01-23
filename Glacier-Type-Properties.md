@@ -210,3 +210,17 @@ Properties:
 | rSpeechSound | ZSDOwner(int?) | 0x208  | ?       |
 | property_218 | ZSDOwner(int?) | 0x218  | ?       |
 | property_228 | float          | 0x228  | ?       |
+
+ZPlayer
+-------
+
+Description:
+> Base class for player
+
+Parent type: ZLNKWHANDS
+
+Properties:
+
+| Name         | Type           | Offset | Comment |
+|--------------|----------------|--------|---------|
+| property_404 | int            | 0x404  | ?       |
