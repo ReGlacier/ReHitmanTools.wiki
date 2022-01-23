@@ -257,3 +257,19 @@ Properties:
 | property_1A0 | float              | 0x1A0  | ?       |
 | property_1A4 | ZGEOMREF (string)  | 0x1A4  | ?       |
 | property_1A8 | ZAUDIOREF (int)    | 0x1A8  | ?       |
+
+ZHM3Actor
+---------
+
+Description:
+> HBM specific NPC
+
+Parent type: ZActor
+
+Properties:
+
+| Name         | Type                   | Offset | Comment |
+|--------------|------------------------|--------|---------|
+| property_900 | ZGEOMREF (string)      | 0x900  | ZHM3Actor [says](https://github.com/ReGlacier/ReHitman/blob/dev/febrary_changes/ReHitman/BloodMoney/include/BloodMoney/Game/ZHM3Actor.h#L86) that this is enum |
+| OverrideHitpoints | uint              | N/A    | ? |
+| property_9D8      | ZGEOMREF (string) | 0x9D8  | ? |
