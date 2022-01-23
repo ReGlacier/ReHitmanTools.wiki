@@ -36,6 +36,36 @@ Properties:
 |------|------|--------|
 | Invisible | bool | N/A |
 
+ZCAMERA
+--------
+
+Description:
+> Base class for in-game camera
+
+Parent type: ZGEOM
+
+Properties:
+
+| Name              | Type                 | Offset | Comment                  |
+|-------------------|----------------------|--------|--------------------------|
+| property_44       | float                | 0x44   | ?                        |
+| property_48       | float                | 0x48   | ?                        |
+| property_4C       | float                | 0x4C   | ?                        |
+| property_54       | uint                 | 0x54   | ?                        |
+| property_58       | float                | 0x58   | ?                        |
+| property_5C       | float                | 0x5C   | ?                        |
+| AspectRatioParams | ZCamAspectParms(int) | N/A    | case 1: 4:3              |
+|                   |                      |        | case 2: widescreen       |
+|                   |                      |        | case 3: "panavision"     |
+|                   |                      |        | NEED TEST THIS PROPERTY  |
+| DisableGates      | bool                 | N/A    | Disable or enable gates  |
+| FogEnabled        | bool                 | N/A    | Enable or disable fog    |
+| FOV               | float                | N/A    | Set FOV for camera       |
+| WinPos (Viewport?)| float[4]             | N/A    | Set WinPos (viewport)    |
+| TargetSubWindow   | int                  | N/A    | ?                        |
+| WindowListPrio    | int                  | N/A    | ?                        |
+| BackColor         | int[3]               | N/A    | Camera background color (RGB) |
+
 ZGROUP
 -------
 
