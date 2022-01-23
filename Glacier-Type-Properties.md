@@ -215,7 +215,7 @@ ZPlayer
 -------
 
 Description:
-> Base class for player
+> Base class for the player
 
 Parent type: ZLNKWHANDS
 
@@ -224,3 +224,17 @@ Properties:
 | Name         | Type           | Offset | Comment |
 |--------------|----------------|--------|---------|
 | property_404 | int            | 0x404  | ?       |
+
+ZActor
+------
+
+Description:
+> Base class for NPC
+
+Parent type: ZLNKWHANDS
+
+Properties:
+
+| Name         | Type               | Offset | Comment |
+|--------------|--------------------|--------|---------|
+| property_580 | REFTAB (container) | 0x580  | ?       |
