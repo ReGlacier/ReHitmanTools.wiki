@@ -139,3 +139,20 @@ Properties:
 |             |              TYPE_Hover = 0x2                |      |                               |
 |             |              TYPE_Pushed = 0x1               |      |                               |
 |             |              TYPE_Normal = 0x0               |      |                               |
+
+
+ZWINPIC
+------
+
+Description:
+> Represents image in ZWINDOWS subsystem
+
+Parent type: ZWINOBJ
+
+Properties:
+
+| Name | Type | Offset | Comment |
+|------|------|--------|---------|
+| Width | int | 0x84 | Width of the picture |
+| Height | int | 0x88 | Height of the picture |
+| PicResourcePrim | uint | N/A | PrimID of resource |
