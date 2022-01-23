@@ -92,3 +92,42 @@ Properties:
 | NeighborsOffset | uint | 0x84 | Contains offset in BUF file for 'neighbors' |
 | EnvironmentLight | ZGEOMREF (string) | ? | Contains entity ID of type ZENVIRONMENT | 
 | property_134 | float[3] | ? | ? |
+
+
+ZWINOBJ
+------
+
+Description:
+> Generic object of ZWINDOWS subsystem
+
+Parent type: ZSTDOBJ
+
+Properties:
+
+| Name | Type | Offset | Comment |
+|------|------|--------|---------|
+| property_7E | int8                                         | 0x7E | ? |
+| property_7F | int8                                         | 0x7F | ? |
+| Alignment   | EAlignment : ALIGNMENT_None   = 0xF          | N/A  | Alignment of widget on screen |
+|             |              ALIGNMENT_Middle = 0xE          |      |                               |
+|             |              ALIGNMENT_Bottom = 0xD          |      |                               |
+|             |              ALIGNMENT_Top    = 0xC          |      |                               |
+|             |              ALIGNMENT_Center = 0xB          |      |                               |
+|             |              ALIGNMENT_Right = 0xA           |      |                               |
+|             |              ALIGNMENT_Left = 0x9            |      |                               |
+|             |              ALIGNMENT_Middle_Center = 0x8   |      |                               |
+|             |              ALIGNMENT_Middle_Right = 0x7    |      |                               |
+|             |              ALIGNMENT_Middle_Left = 0x6     |      |                               |
+|             |              ALIGNMENT_Bottom_Center = 0x5   |      |                               |
+|             |              ALIGNMENT_Bottom_Right = 0x4    |      |                               |
+|             |              ALIGNMENT_Bottom_Left = 0x3     |      |                               |
+|             |              ALIGNMENT_Top_Center = 0x2      |      |                               |
+|             |              ALIGNMENT_Top_Right = 0x1       |      |                               |
+|             |              ALIGNMENT_Top_Left = 0x0        |      |                               |
+| DrawMode    | EDrawMode :  DRAWMODE_HARDOPACITY = 0x6      | N/A  | Render mode of ZWINOBJ        |
+|             |              DRAWMODE_OPACITY = 0x5          |      |                               |
+|             |              DRAWMODE_MUL = 0x4              |      |                               |
+|             |              DRAWMODE_TRANS = 0x3            |      |                               |
+|             |              DRAWMODE_SUB = 0x2              |      |                               |
+|             |              DRAWMODE_ADD = 0x1              |      |                               |
+|             |              DRAWMODE_NORMAL = 0x0           |      |                               |
