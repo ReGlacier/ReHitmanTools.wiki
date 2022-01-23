@@ -238,3 +238,22 @@ Properties:
 | Name         | Type               | Offset | Comment |
 |--------------|--------------------|--------|---------|
 | property_580 | REFTAB (container) | 0x580  | ?       |
+
+ZHM3Boid
+---------
+
+Description:
+> Base class for any boid on scene
+
+Parent type: ZIKLNKOBJ
+
+Properties:
+
+| Name         | Type               | Offset | Comment |
+|--------------|--------------------|--------|---------|
+| property_18C | float              | 0x18C  | ?       |
+| property_194 | float              | 0x194  | ?       |
+| property_19C | float              | 0x19C  | ?       |
+| property_1A0 | float              | 0x1A0  | ?       |
+| property_1A4 | ZGEOMREF (string)  | 0x1A4  | ?       |
+| property_1A8 | ZAUDIOREF (int)    | 0x1A8  | ?       |
