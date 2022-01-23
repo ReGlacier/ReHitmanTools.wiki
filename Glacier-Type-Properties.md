@@ -131,3 +131,11 @@ Properties:
 |             |              DRAWMODE_SUB = 0x2              |      |                               |
 |             |              DRAWMODE_ADD = 0x1              |      |                               |
 |             |              DRAWMODE_NORMAL = 0x0           |      |                               |
+| Type        | EType :      TYPE_Background = 0x7           | N/A  | Type of ZWINOBJ entity        |
+|             |              TYPE_Invisible = 0x6            |      |                               |
+|             |              TYPE_Disabled = 0x5             |      |                               |
+|             |              TYPE_Checked = 0x4              |      |                               |
+|             |              TYPE_Focused = 0x3              |      |                               |
+|             |              TYPE_Hover = 0x2                |      |                               |
+|             |              TYPE_Pushed = 0x1               |      |                               |
+|             |              TYPE_Normal = 0x0               |      |                               |
