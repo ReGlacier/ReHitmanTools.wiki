@@ -173,3 +173,24 @@ Properties:
 | MeshVariantId | ZMESHVARIANT (int) | 0x48 | Id of mesh variant |
 | property_60 | ZAUDIOREF (int) | 0x60 | ? |
 | AnimCollection | ZANIM (string) | N/A | Reference to animations collection |
+
+
+ZIKLNKOBJ
+---------
+
+Description:
+> Represents IK (Inverse Kinematics) in-game object
+
+Parent type: ZLNKOBJ
+
+Properties: no properties
+
+ZCTRLIKLNKOBJ
+-------------
+
+Description:
+> Represents controllable (by player or AI) LNK objects
+
+Parent type: ZIKLNKOBJ
+
+Properties: no properties
