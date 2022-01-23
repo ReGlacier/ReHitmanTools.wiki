@@ -287,3 +287,14 @@ Properties:
 | Name          | Type                   | Offset | Comment           |
 |---------------|------------------------|--------|-------------------|
 | property_12CC | ZROOM (uint)           | 0x12CC | some REF to ZROOM |
+
+
+ZEventBase
+-----------
+
+Description: 
+> Base class for 'ZEvent' things
+
+Parent type: RTP::cBase
+
+Properties: no properties
