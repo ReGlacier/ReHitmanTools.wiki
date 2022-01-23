@@ -156,3 +156,20 @@ Properties:
 | Width | int | 0x84 | Width of the picture |
 | Height | int | 0x88 | Height of the picture |
 | PicResourcePrim | uint | N/A | PrimID of resource |
+
+
+ZLNKOBJ
+------
+
+Description:
+> Represents any in-game object
+
+Parent type: ZSTDOBJ
+
+Properties:
+
+| Name | Type | Offset | Comment |
+|------|------|--------|---------|
+| MeshVariantId | ZMESHVARIANT (int) | 0x48 | Id of mesh variant |
+| property_60 | ZAUDIOREF (int) | 0x60 | ? |
+| AnimCollection | ZANIM (string) | N/A | Reference to animations collection |
