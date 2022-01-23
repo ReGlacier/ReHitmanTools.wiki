@@ -298,3 +298,17 @@ Description:
 Parent type: RTP::cBase
 
 Properties: no properties
+
+CInventory
+-----------
+
+Description:
+> Represents inventory of Actor/Player
+
+Parent type: ZEventBase
+
+Properties:
+
+| Name          | Type                     | Offset | Comment                                        |
+|---------------|--------------------------|--------|------------------------------------------------|
+| Items         | REFTAB (array of string) | 0x30   | Array of strings (names of items in inventory) |
