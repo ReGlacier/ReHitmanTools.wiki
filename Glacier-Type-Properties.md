@@ -194,3 +194,19 @@ Description:
 Parent type: ZIKLNKOBJ
 
 Properties: no properties
+
+ZLNKWHANDS
+-----------
+
+Description:
+> Represents LNK object with hands (at least 2)
+
+Parent type: ZCTRLIKLNKOBJ
+
+Properties:
+
+| Name         | Type     | Offset | Comment |
+|--------------|----------|--------|---------|
+| property_208 | ZSDOwner | 0x208  | ?       |
+| property_218 | ZSDOwner | 0x218  | ?       |
+| property_228 | float    | 0x228  | ?       |
