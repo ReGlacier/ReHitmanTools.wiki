@@ -114,7 +114,7 @@ Properties:
 | property_84 | int8 | 0x84 | ? |
 | property_A4 | ZAUDIOREF (int) | 0xA4 | ? |
 | NoiseLevel | ENoiseLevel: eNoEvents = 5, eVeryNoisy = 4, eNoisy = 3, eNormal = 2, eQuiet = 1, eSuperQuiet = 0) | N/A | Describes noise level on scene |
-| Location | ELocation: eBOTH = 3, eINSIDE = 2, eOUTSIDE = 1, eOUTSIDE = 0 | Describes type of location | 
+| Location | ELocation: eBOTH = 3, eINSIDE = 2, eOUTSIDE = 1, eUNDEFINED = 0 | Describes type of location | 
 | property_12C | container | 0x12C | ? |
 | NotInRoomData | bool | N/A | ? Maybe something about room tree coli data |
 | DisableAudiEvt | bool | N/A | ? Disable Audio Environment? |
