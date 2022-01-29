@@ -22,6 +22,53 @@ Properties:
 | Inactive | bool | N/A |
 | PrimId | int | N/A |
 
+ZLIGHT
+------
+
+Description:
+> Base class of any light source on scene
+
+Parent type: ZGEOM
+
+Properties:
+
+| Name | Type | Offset | Comment |
+|------|------|--------|---------|
+| ParentBound | bool | N/A | ? |
+| ExcludeList | ZREFTAB32 | N/A | List of geoms excluded of lighting |
+| StaticShadowList | ZREFTAB32 | N/A | List of geoms with only static shadows |
+
+ZOMNILIGHT
+-----------
+
+Description:
+> (?) Another kind of light source?
+
+Parent type: ZLIGHT
+
+Properties: no properties
+
+ZENVIRONMENT
+------------
+
+Description:
+> Environment color settings
+
+Parent type: ZLIGHT
+
+Properties:
+
+| Name | Type | Offset | Comment |
+|------|------|--------|---------|
+| AmbientEnable | bool | N/A | Enable or disable ambient color |
+| CharacterLight | bool | N/A | ? |
+| CharacterShadow | bool | N/A | ? |
+| FogEnable | bool | N/A | ? |
+| property_24 | ZCOLOR (int) | 0x24 | ? |
+| property_28 | ZCOLOR (int) | 0x28 | ? |
+| property_2C | ZCOLOR (int) | 0x2C | ? |
+| property_30 | ZCOLOR (int) | 0x30 | ? |
+
 ZSTDOBJ
 -------
 
@@ -35,6 +82,16 @@ Properties:
 | Name | Type | Offset |
 |------|------|--------|
 | Invisible | bool | N/A |
+
+ZBOUND
+------
+
+Description:
+> Declares region on scene
+
+Parent type: ZSTDOBJ
+
+Properties: no properties
 
 ZCAMERA
 --------
@@ -624,3 +681,46 @@ Properties:
 | property_54   | ZMsg                        | 0x54   | ? |
 | property_56   | bool                        | 0x56   | ? |
 | property_58   | ZGEOMREF (string)           | 0x58   | (?) Name of geom which should be pre-allocated |
+
+ZShotActivate
+-------------
+
+Description:
+> IDK
+
+Parent type: ZEventBase
+
+Properties:
+
+| Name          | Type                        | Offset | Comment                                        |
+|---------------|-----------------------------|--------|------------------------------------------------|
+| property_3C   | bool                        | 0x3C   | ? |
+| property_40   | ZGEOMREF (string)           | 0x40   | ? |
+| property_44   | int8                        | 0x44   | ? |
+| rtActivate    | ZREFTAB32                   | N/A    | ? |
+| rtDelete      | ZREFTAB32                   | N/A    | ? |
+| property_48   | float                       | 0x48   | ? |
+| property_4C   | float                       | 0x4C   | ? |
+
+
+CExplosionController
+----------------------
+
+Description:
+> Controls explosions on scene
+
+Parent type: ZEventBase
+
+Properties:
+
+| Name          | Type                        | Offset | Comment                                        |
+|---------------|-----------------------------|--------|------------------------------------------------|
+| property_2C   | float | 0x2C | ? |
+| property_30   | float | 0x30 | ? |
+| property_34   | float | 0x34 | ? |
+| property_38   | ZGEOMREF | 0x38 | ? |
+| property_3C   | ZGEOMREF | 0x3C | ? |
+| property_40   | ZREFTAB32 | 0x40 | ? |
+| property_5C   | ZREFTAB32 | 0x5C | ? |
+| property_78   | float | 0x78 | ? |
+| property_7C   | ZMsg  | 0x7C | ? |
