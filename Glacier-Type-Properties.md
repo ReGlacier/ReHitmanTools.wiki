@@ -951,3 +951,35 @@ Properties:
 | Name          | Type                         | Offset | Comment                                        |
 |---------------|------------------------------|--------|------------------------------------------------|
 | Name          | string                       | N/A    | Name of variable |
+
+ZMatPosAnim
+----------------------
+
+Description:
+> IDK
+
+Parent type: ZEventBase
+
+Properties:
+
+| Name          | Type                         | Offset | Comment                                        |
+|---------------|------------------------------|--------|------------------------------------------------|
+| property_48   | ZMsg                         | 0x48   | ? |
+| property_4C   | ZVector3F                    | 0x4C   | ? |
+| property_88   | bool                         | 0x88   | ? |
+| property_89   | bool                         | 0x89   | ? |
+| property_8A   | bool                         | 0x8A   | ? |
+| property_8B   | bool                         | 0x8B   | ? |
+| property_8C   | bool                         | 0x8C   | ? |
+| property_8D   | bool                         | 0x8D   | ? |
+| property_8E   | bool                         | 0x8E   | ? |
+| property_8F   | bool                         | 0x8F   | ? |
+| property_90   | bool                         | 0x90   | ? |
+| property_C0   | float                        | 0xC0   | ? |
+| property_C4   | float                        | 0xC4   | ? |
+| property_C8   | int                          | 0xC8   | ? |
+| property_CC   | int                          | 0xCC   | ? |
+| property_D0   | ZMatPosAnim.EPhase           | 0xD0   | ? |
+|               |     eSiblingSharedRandom__ = 2 | | |
+|               |     eRandom__ = 1 | | |
+|               |     eNeutral__ = 0 | | |
