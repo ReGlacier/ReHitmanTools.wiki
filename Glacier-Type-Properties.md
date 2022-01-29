@@ -83,6 +83,20 @@ Properties:
 |------|------|--------|
 | Invisible | bool | N/A |
 
+ZSNDOBJ
+-------
+
+Description:
+> Base class for sound source on scene
+
+Parent type: ZSTDOBJ
+
+Properties:
+
+| Name | Type | Offset |
+|------|------|--------|
+| Sound | ZAUDIOREF | 0xC |
+
 ZBOUND
 ------
 
