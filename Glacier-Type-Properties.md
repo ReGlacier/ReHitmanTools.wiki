@@ -552,3 +552,27 @@ Description:
 Parent type: ZItemWeapon
 
 Properties: no properties
+
+ZShatter
+--------
+
+Description:
+> IDK
+
+Parent type: ZEventBase
+
+Properties:
+
+| Name          | Type                        | Offset | Comment                                        |
+|---------------|-----------------------------|--------|------------------------------------------------|
+| property_3C   | ZGEOMREF (string)           | 0x3C   | ? |
+| RemovalsList  | ZREFTAB32                   | N/A    | ? |
+| RemainsList   | ZREFTAB32                   | N/A    | ? |
+| AlignPivot    | bool                        | N/A    | ? |
+| property_40   | ZAUDIOREF                   | 0x40   | ? |
+| property_44   | ZAUDIOREF                   | 0x44   | ? |
+| property_48   | ZAUDIOREF                   | 0x48   | ? |
+| property_4C   | float                       | 0x4C   | ? |
+| ProjectileHit | bool                        | N/A    | ? |
+| Frozen        | bool                        | N/A    | ? |
+| Vital         | bool                        | N/A    | ? |
