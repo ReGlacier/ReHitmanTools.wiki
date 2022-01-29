@@ -172,6 +172,32 @@ Parent type: ZSTDOBJ
 
 Properties: no properties
 
+ZHM3HitmanMovementGuide
+------------------------
+
+Description:
+> Movement controller on specific area on the scene
+
+Parent type: ZSTDOBJ
+
+Properties:
+
+| Name           | Type                      | Offset | Comment                |
+|----------------|---------------------------|--------|------------------------|
+| GuideType      | EHM3GuideType             | 0x84   | Type of movement guide |
+| | eAnyGuide = 32769 | |
+| | eNoGuide = 32768 | |
+| | eJumpBalcony = 8 | |
+| | eDrainPipe = 7 | |
+| | eLadder = 6 | |
+| | eScaleWall = 5 | |
+| | eWindow = 4 | |
+| | ePassObstacle = 3 | |
+| | eClimbBox = 2 | |
+| | eLedge = 1 | |
+| | eClimbWall = 0 | |
+| StartTransform | ZMatrix34F (float[12]) | 0x88 | Start player transform (Mat3x4 ?) |
+
 ZCAMERA
 --------
 
