@@ -897,7 +897,7 @@ Properties:
 |               |   eNeutral = 0               |        | |
 
 ZAudio_PlaySound
------------
+-----------------
 
 Description:
 > Play sound on message (?)
@@ -911,3 +911,29 @@ Properties:
 | property_2C   |  ZAUDIOREF   | 0x2C | ? |
 | property_30   |  ZMsg        | 0x30 | ? |
 | property_32   |  ZMsg        | 0x32 | ? |
+
+ZPostFilterAnimEvent
+---------------------
+
+Description:
+> IDK
+
+Parent type: ZEventBase
+
+Properties:
+
+| Name          | Type                         | Offset | Comment                                        |
+|---------------|------------------------------|--------|------------------------------------------------|
+| property_84   | ZGEOMREF                     | 0x84   | |
+| property_A8   | string                       | 0xA8   | |
+| Priority      | EPriority                    | 0xAC   | |
+|               |      CAMERAEFFECT = 3        |        | |
+|               |      CAMERA       = 2        |        | |
+|               |      SCENEEFFECT  = 1        |        | |
+|               |      SCENE        = 0        |        | |
+| property_B0   | bool                         | 0xB0   | |
+| property_B1   | bool                         | 0xB1   | |
+| property_B2   | bool                         | 0xB2   | |
+| property_B4   | float                        | 0xB4   | |
+| property_B8   | ZMsg                         | 0xB8   | |
+| property_BC   | int                          | 0xBC   | |
