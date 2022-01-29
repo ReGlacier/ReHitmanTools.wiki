@@ -937,3 +937,17 @@ Properties:
 | property_B4   | float                        | 0xB4   | |
 | property_B8   | ZMsg                         | 0xB8   | |
 | property_BC   | int                          | 0xBC   | |
+
+CRegisterSceneValName
+----------------------
+
+Description:
+> Register CCom variable in scene with specified name
+
+Parent type: ZEventBase
+
+Properties:
+
+| Name          | Type                         | Offset | Comment                                        |
+|---------------|------------------------------|--------|------------------------------------------------|
+| Name          | string                       | N/A    | Name of variable |
