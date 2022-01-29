@@ -198,6 +198,20 @@ Properties:
 | | eClimbWall = 0 | |
 | StartTransform | ZMatrix34F (float[12]) | 0x88 | Start player transform (Mat3x4 ?) |
 
+ZHM3ClothBundle
+---------------
+
+Description:
+> Represents cloth bundle object on scene (place where player can change uniform)
+
+Parent type: ZSTDOBJ
+
+Properties:
+
+| Name           | Type                      | Offset | Comment                |
+|----------------|---------------------------|--------|------------------------|
+| UnkGeom        | ZGEOMREF (string)         | 0xC    | ? |
+
 ZCAMERA
 --------
 
