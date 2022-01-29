@@ -342,3 +342,19 @@ Properties:
 | Name          | Type                     | Offset | Comment                                        |
 |---------------|--------------------------|--------|------------------------------------------------|
 | Items         | REFTAB (array of string) | 0x30   | Array of strings (names of items in inventory) |
+
+
+ZLoader_Sequence_Setup
+----------------------
+
+Description:
+> Represents information about loader screen player
+
+Parent type: ZSTDOBJ
+
+Properties:
+
+| Name          | Type                     | Offset | Comment                                        |
+|---------------|--------------------------|--------|------------------------------------------------|
+| property_C    | ZFILENAME (string)       | 0xC    | ?                                              |
+| property_10   | ZREFTAB32 (?)            | 0x10   | ?                                              |
