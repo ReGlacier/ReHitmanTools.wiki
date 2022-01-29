@@ -375,3 +375,42 @@ Properties:
 |---------------|--------------------------|--------|------------------------------------------------|
 | property_C    | ZFILENAME (string)       | 0xC    | ?                                              |
 | property_10   | ZREFTAB32 (?)            | 0x10   | ?                                              |
+
+ZItem
+------
+
+Description:
+> Represents any item on the scene
+
+Parent type: ZGROUP
+
+Properties:
+
+| Name          | Type                     | Offset | Comment                                        |
+|---------------|--------------------------|--------|------------------------------------------------|
+| property_4C   | ZGEOMREF (string)        | 0x4C   | ?                                              |
+| property_50   | bool                     | 0x50   | ?                                              |
+
+ZItemAmmo
+----------
+
+Description:
+> Represents ammo item on the scene
+
+Parent type: ZItem
+
+Properties:
+
+| Name          | Type                     | Offset | Comment                                                                                   |
+|---------------|--------------------------|--------|-------------------------------------------------------------------------------------------|
+| property_80   | int                      | 0x80   | **NOTE** I guess it's projectiles amount but it conflicts with IDA DB. Need to check it.  |
+
+ZHM3ItemAmmo
+-------------
+
+Description:
+> Represents ammo item on the scene (specific for Hitman Blood Money)
+
+Parent type: ZItemAmmo
+
+Properties: no properties
