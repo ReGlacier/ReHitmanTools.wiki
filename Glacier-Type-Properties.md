@@ -895,3 +895,19 @@ Properties:
 |               |   eSiblingSharedRandom = 2   |        | |
 |               |   eRandom = 1                |        | |
 |               |   eNeutral = 0               |        | |
+
+ZAudio_PlaySound
+-----------
+
+Description:
+> Play sound on message (?)
+
+Parent type: ZEventBase
+
+Properties:
+
+| Name          | Type                         | Offset | Comment                                        |
+|---------------|------------------------------|--------|------------------------------------------------|
+| property_2C   |  ZAUDIOREF   | 0x2C | ? |
+| property_30   |  ZMsg        | 0x30 | ? |
+| property_32   |  ZMsg        | 0x32 | ? |
