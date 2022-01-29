@@ -830,3 +830,27 @@ Properties:
 | property_5C   | ZREFTAB32 | 0x5C | ? |
 | property_78   | float | 0x78 | ? |
 | property_7C   | ZMsg  | 0x7C | ? |
+
+ZParamAnim
+-----------
+
+Description:
+> Animation parameters for specific object
+
+Parent type: ZEventBase
+
+Properties:
+
+| Name          | Type                         | Offset | Comment                                        |
+|---------------|------------------------------|--------|------------------------------------------------|
+| property_2C   | bool                         | 0x2C   | ? |
+| property_38   | float                        | 0x38   | ? |
+| property_3C   | float                        | 0x3C   | ? |
+| property_108  | ZMsg                         | 0x108  | ? |
+| property_10A  | bool                         | 0x10A  | ? |
+| property_10B  | bool                         | 0x10B  | ? |
+| property_10C  | float                        | 0x10C  | ? |
+| property_110  | EPhase                       | 0x110  | ? |
+|               |   eSiblingSharedRandom = 2   |        | |
+|               |   eRandom = 1                |        | |
+|               |   eNeutral = 0               |        | |
