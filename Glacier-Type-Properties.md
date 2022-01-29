@@ -666,6 +666,33 @@ Properties:
 | property_C    | ZFILENAME (string)       | 0xC    | ?                                              |
 | property_10   | ZREFTAB32 (?)            | 0x10   | ?                                              |
 
+ZHM3HmAs
+------
+
+Description:
+> Represents player (and NPC) uniform
+
+Parent type: ZGROUP
+
+Properties:
+
+| Name          | Type                     | Offset | Comment                                        |
+|---------------|--------------------------|--------|------------------------------------------------|
+| property_48  | ZGEOMREF              | 0x48 | ? |
+| property_4C  | ZAUDIOREF             | 0x4C | ? |
+| property_50  | ZREFTAB32             | 0x50 | ? |
+| DressQuality | EDressQuality         | 0x6C |   |
+|              |  eQualityHitman = 4   |      |   |
+|              |  eQualityPerfect = 3  |      |   |
+|              |  eQualitySuper = 2    |      |   |
+|              |  eQualityGood = 1     |      |   |
+|              |  eQualityBad = 0      |      |   |
+| SecurityZone | ESecurityZone (int)   | 0x70 | Mask of allowed security zones |
+| property_74  | ZREFTAB32             | 0x74 | ? |
+| property_90  | int                   | 0x90 | ? |
+| property_94  | bool                  | 0x94 | ? |
+| property_98  | string                | 0x98 | ? |
+
 ZItem
 ------
 
