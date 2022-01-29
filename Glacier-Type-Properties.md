@@ -111,17 +111,18 @@ Properties:
 | property_54       | uint                 | 0x54   | ?                        |
 | property_58       | float                | 0x58   | ?                        |
 | property_5C       | float                | 0x5C   | ?                        |
-| AspectRatioParams | ZCamAspectParms(int) | N/A    | case 1: 4:3              |
-|                   |                      |        | case 2: widescreen       |
-|                   |                      |        | case 3: "panavision"     |
-|                   |                      |        | NEED TEST THIS PROPERTY  |
+| AspectRatioParams | ZCamAspectParms      | N/A    | Aspect ratio preset      |
+|                   |  CAMERA_ASPECT_FORCE_4_3 = 3 | | |
+|                   |  CAMERA_ASPECT_PANAVISION = 2 | | |
+|                   |  CAMERA_ASPECT_WIDESCREEN = 1 | | |
+|                   |  CAMERA_ASPECT_NORMAL     = 0 | | |
 | DisableGates      | bool                 | N/A    | Disable or enable gates  |
 | FogEnabled        | bool                 | N/A    | Enable or disable fog    |
 | FOV               | float                | N/A    | Set FOV for camera       |
-| WinPos (Viewport?)| float[4]             | N/A    | Set WinPos (viewport)    |
+| WinPos (Viewport?)| ZViewport (float[4]) | N/A    | Set WinPos (viewport)    |
 | TargetSubWindow   | int                  | N/A    | ?                        |
 | WindowListPrio    | int                  | N/A    | ?                        |
-| BackColor         | int[3]               | N/A    | Camera background color (RGB) |
+| BackColor         | ZRGB (int[3])        | N/A    | Camera background color (RGB) |
 
 ZGROUP
 -------
