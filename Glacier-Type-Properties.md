@@ -97,6 +97,22 @@ Properties:
 |------|------|--------|
 | Sound | ZAUDIOREF | 0xC |
 
+ZBoxPrimitive
+--------------
+
+Description:
+> Logical box on scene
+
+Parent type: ZSTDOBJ
+
+Properties:
+
+| Name | Type | Offset |
+|------|------|--------|
+| ScaleX | float | N/A |
+| ScaleY | float | N/A |
+| ScaleZ | float | N/A |
+
 ZBOUND
 ------
 
