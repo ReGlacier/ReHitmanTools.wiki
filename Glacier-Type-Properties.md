@@ -578,7 +578,7 @@ Properties:
 | Vital         | bool                        | N/A    | ? |
 
 ZMsgForward
---------
+------------
 
 Description:
 > Forwards messages to the receiver
@@ -591,3 +591,36 @@ Properties:
 |---------------|-----------------------------|--------|------------------------------------------------|
 | Receiver      | ZGEOMREF (string)           | 0x2C   | Name of geom which will receive messages       |
 | MessageID     | ZMsg                        | 0x30   | ? |
+
+ZAffectedByLightSwitch
+-----------------------
+
+Description:
+> IDK
+
+Parent type: ZEventBase
+
+Properties:
+
+| Name          | Type                        | Offset | Comment                                        |
+|---------------|-----------------------------|--------|------------------------------------------------|
+| property_2C   | ZREFTAB                     | 0x2C   | ? |
+| property_48   | ZREFTAB                     | 0x48   | ? |
+
+
+ZAllocMany
+-----------
+
+Description:
+> Think allocates many instances of one geom (aka ZGEOM pool)
+
+Parent type: ZGROUP
+
+Properties:
+
+| Name          | Type                        | Offset | Comment                                        |
+|---------------|-----------------------------|--------|------------------------------------------------|
+| property_48   | Int16                       | 0x48   | (?) How much allocate geoms |
+| property_54   | ZMsg                        | 0x54   | ? |
+| property_56   | bool                        | 0x56   | ? |
+| property_58   | ZGEOMREF (string)           | 0x58   | (?) Name of geom which should be pre-allocated |
