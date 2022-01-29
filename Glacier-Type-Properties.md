@@ -329,6 +329,23 @@ Parent type: RTP::cBase
 
 Properties: no properties
 
+ZScriptC
+---------
+
+Description:
+> Represents script for any object (attached as controller)
+
+Parent type: ZEventBase
+
+Properties:
+
+| Name          | Type                     | Offset | Comment                                        |
+|---------------|--------------------------|--------|------------------------------------------------|
+| ScriptName    | string                   | N/A    | Name of script in ScriptCModule (ZDefinitions) |
+
+> **NOTE**: ZScriptC declares some fields at runtime. Be aware and skip all other properties or think about how to prepare em'all at runtime.
+See `ZScriptC::PostLoad` method (at 0x0054D780 for details)
+
 CInventory
 -----------
 
