@@ -48,6 +48,55 @@ Parent type: ZLIGHT
 
 Properties: no properties
 
+ZSPOTLIGHT
+-----------
+
+Description:
+> (?) Another kind of light source?
+
+Parent type: ZLIGHT
+
+Properties: no properties
+
+ZSPOTLIGHTSQUARE
+----------------
+
+Description:
+> (?) Another kind of light source?
+
+Parent type: ZLIGHT
+
+Properties:
+
+| Name | Type | Offset | Comment |
+|------|------|--------|---------|
+| property_10   | ZVector3F          | 0x10 | N/A |
+| property_1C   | int16              | 0x1C | N/A |
+| property_20   | ZVector3F          | 0x20 | N/A |
+| property_2C   | float              | 0x2C | N/A |
+| property_30   | float              | 0x30 | N/A |
+| property_34   | float              | 0x34 | N/A |
+| property_38   | float              | 0x38 | N/A |
+| property_3C   | ZVector3F          | 0x3C | N/A |
+| property_48   | float              | 0x48 | N/A |
+| property_4C   | float              | 0x4C | N/A |
+| property_50   | float              | 0x50 | N/A |
+| property_54   | ZGEOMREF (string)  | 0x54 | N/A |
+| property_58   | int                | 0x58 | N/A |
+| property_5C   | int                | 0x5C | N/A |
+| property_60   | bool               | 0x60 | N/A |
+| property_64   | float              | 0x64 | N/A |
+| property_68   | int                | 0x68 | N/A |
+| property_6C   | bool               | 0x6C | N/A |
+| property_6D   | bool               | 0x6D | N/A |
+| property_6E   | ZMsg               | 0x6E | N/A |
+| IsGlobal      | bool               | N/A  | N/A |
+| bHide         | bool               | N/A  | N/A |
+| bLighting     | bool               | N/A  | N/A |
+| bAutoStart    | bool               | N/A  | N/A |
+| bDeactivate   | bool               | N/A  | N/A |
+| szParticleTemplateName | string    | N/A  | N/A |
+
 ZENVIRONMENT
 ------------
 
