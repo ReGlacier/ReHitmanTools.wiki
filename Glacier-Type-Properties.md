@@ -518,6 +518,20 @@ Properties:
 |---------------|--------------------------|--------|-------------------------------------------------------------------------------------------|
 | property_80   | int                      | 0x80   | **NOTE** I guess it's projectiles amount but it conflicts with IDA DB. Need to check it.  |
 
+ZItemWeapon
+------------
+
+Description:
+> Represents gun item on the scene
+
+Parent type: ZItem
+
+Properties:
+
+| Name          | Type                     | Offset | Comment                                                                                   |
+|---------------|--------------------------|--------|-------------------------------------------------------------------------------------------|
+| property_90   | int                      | 0x90   | ?                                                                                         |
+
 ZHM3ItemAmmo
 -------------
 
@@ -525,5 +539,16 @@ Description:
 > Represents ammo item on the scene (specific for Hitman Blood Money)
 
 Parent type: ZItemAmmo
+
+Properties: no properties
+
+
+ZHM3ItemWeapon
+---------------
+
+Description:
+> Represents any gun on scene (specific for Hitman Blood Money)
+
+Parent type: ZItemWeapon
 
 Properties: no properties
