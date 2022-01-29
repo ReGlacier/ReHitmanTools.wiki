@@ -410,9 +410,6 @@ Properties:
 ZAction
 --------
 
-ZLoader_Sequence_Setup
-----------------------
-
 Description:
 > Represents 'action' marker for the game. When you near to geom with this marker game will show this action in action UI.
 
