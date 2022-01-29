@@ -576,3 +576,18 @@ Properties:
 | ProjectileHit | bool                        | N/A    | ? |
 | Frozen        | bool                        | N/A    | ? |
 | Vital         | bool                        | N/A    | ? |
+
+ZMsgForward
+--------
+
+Description:
+> Forwards messages to the receiver
+
+Parent type: ZEventBase
+
+Properties:
+
+| Name          | Type                        | Offset | Comment                                        |
+|---------------|-----------------------------|--------|------------------------------------------------|
+| Receiver      | ZGEOMREF (string)           | 0x2C   | Name of geom which will receive messages       |
+| MessageID     | ZMsg                        | 0x30   | ? |
