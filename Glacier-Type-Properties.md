@@ -361,6 +361,52 @@ Properties:
 | Items         | REFTAB (array of string) | 0x30   | Array of strings (names of items in inventory) |
 
 
+CMapObject
+-----------
+
+Description:
+> Add marker on map for owner ZGEOM (geom where added CMapObject controller)
+
+Parent type: ZEventBase
+
+Properties:
+
+| Name          | Type                          | Offset | Comment                                        |
+|---------------|-------------------------------|--------|------------------------------------------------|
+| IconType      | CMapObject::EIconType:        | N/A    | Name of icon on map                            |
+|               |  *  DeadOptionalTarget : 29   |        |                                                |
+|               |  *  OptionalTarget : 28       |        |                                                |
+|               |  *  Guardquarters : 27        |        |                                                |
+|               |  *  ICA : 26                  |        |                                                |
+|               |  *  Stairs : 25               |        |                                                |
+|               |  *  VIPDead : 24              |        |                                                |
+|               |  *  VIP : 23                  |        |                                                |
+|               |  *  Helicopter : 22           |        |                                                |
+|               |  *  PoliceDead : 21           |        |                                                |
+|               |  *  Police : 20               |        |                                                |
+|               |  *  AnimalDead : 19           |        |                                                |
+|               |  *  TargetDead : 18           |        |                                                |
+|               |  *  NeutralDead : 17          |        |                                                |
+|               |  *  EnemyDead : 16            |        |                                                |
+|               |  *  Animal : 15               |        |                                                |
+|               |  *  None : 14                 |        |                                                |
+|               |  *  Target : 13               |        |                                                |
+|               |  *  Neutral : 12              |        |                                                |
+|               |  *  Enemy : 11                |        |                                                |
+|               |  *  Hitman : 10               |        |                                                |
+|               |  *  Pickup : 9                |        |                                                |
+|               |  *  ExitPoint : 8             |        |                                                |
+|               |  *  StairsUp : 7              |        |                                                |
+|               |  *  StairsDown : 6            |        |                                                |
+|               |  *  Vehicle : 5               |        |                                                |
+|               |  *  Elevator : 4              |        |                                                |
+|               |  *  PowerSwitch : 3           |        |                                                |
+|               |  *  InterestPoint : 2         |        |                                                |
+|               |  *  Ladder : 1                |        |                                                |
+|               |  *  SewerHole : 0             |        |                                                |
+| IsVisible     | bool                          | N/A    | Is icon visible on map                         |
+
+
 ZLoader_Sequence_Setup
 ----------------------
 
