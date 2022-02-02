@@ -687,7 +687,16 @@ Properties:
 |              |  eQualitySuper = 2    |      |   |
 |              |  eQualityGood = 1     |      |   |
 |              |  eQualityBad = 0      |      |   |
-| SecurityZone | ESecurityZone (int)   | 0x70 | Mask of allowed security zones |
+| SecurityZone | ESecurityZone(bitfield) | 0x70 | Mask of allowed security zones |
+|              |   eZoneMegaForbidden = 128 | | |
+|              |   eZone3B = 64  | | |
+|              |   eZone3A = 32  | | |
+|              |   eZone3 = 16  | | |
+|              |   eZone2B = 8   | | |
+|              |   eZone2A = 4   | | |
+|              |   eZone2 = 2   | | |
+|              |   eZone1 = 1   | | |
+|              |   eZoneUNDEFINED = 0   | | |
 | property_74  | ZREFTAB32             | 0x74 | ? |
 | property_90  | int                   | 0x90 | ? |
 | property_94  | bool                  | 0x94 | ? |
